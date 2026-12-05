@@ -311,3 +311,4 @@ Compiles the React frontend via Vite and bundles the Node.js server into `dist/s
 ## 10. License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+''''
